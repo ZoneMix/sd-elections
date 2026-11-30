@@ -89,3 +89,8 @@ text in [LICENSE](LICENSE) is what governs; this summary is only a guide.
 
 This project is not affiliated with the State of South Dakota, any government agency or any
 campaign. Results are unofficial until the state canvass.
+
+## Documentation
+
+- Human guides: [docs/README.md](docs/README.md) and [DEPLOY.md](DEPLOY.md)
+- Agent guide: [AGENTS.md](AGENTS.md) and [docs/agents/architecture.md](docs/agents/architecture.md)
