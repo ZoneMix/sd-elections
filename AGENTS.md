@@ -36,6 +36,7 @@ contests by type and race number only.
 ```
 npx tsc --noEmit -p .
 npx eslint src worker scripts
+bash scripts/suppression-ratchet.sh
 npm run build
 node scripts/check-ballot-data.mjs
 ```

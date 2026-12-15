@@ -6,7 +6,7 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "eslint",
+    "lint": "bash scripts/suppression-ratchet.sh && eslint",
     "geo": "node scripts/build-geo.mjs",
     "cf:dev": "next build && wrangler dev",
     "deploy": "next build && wrangler deploy"
